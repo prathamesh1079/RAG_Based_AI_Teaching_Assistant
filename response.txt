@@ -1,0 +1,13 @@
+Hi there! I'd be happy to help you find the information about CSS in your Sigma web development course.
+
+So, the user asked where CSS is taught in this course. After reviewing the video chunks, I found that CSS is discussed in several videos.
+
+One of the first instances of CSS discussion happens in Video 2, at timestamp 851.24 seconds into the video. The instructor mentions "I will teach CSS". 
+
+Another instance of CSS discussion occurs in Video 13, starting at 332.76 seconds and ending at 334.16 seconds. Here, the instructor talks about "We will learn modern CSS".
+
+Additionally, a brief mention of CSS can be found in Video 18, where it says "in this course" - but unfortunately I couldn't get more info from that.
+
+And lastly, another instance occurs in Video 4 at 1028.32 seconds and ends at 1030.32 seconds where the instructor talks about "We will learn styling from CSS".
+
+If you want to know more about any of these topics, feel free to check out those specific videos.
